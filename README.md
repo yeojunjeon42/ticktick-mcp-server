@@ -17,5 +17,8 @@ A Model Context Protocol (MCP) server for TickTick, deployed on Vercel.
 
 1. Push to GitHub
 2. Deploy to Vercel: `vercel deploy --prod`
-3. Set `TICKTICK_ACCESS_TOKEN` env var in Vercel
+3. Set environment variables in Vercel:
+   - `TICKTICK_ACCESS_TOKEN` — Your TickTick API access token (required)
+   - `MCP_AUTH_TOKEN` — Bearer token to authenticate incoming MCP requests (recommended)
+   - `MCP_ALLOWED_ORIGIN` — Allowed CORS origin, e.g. `https://claude.ai` (optional, no CORS headers sent if unset)
 4. Add `https://<your-domain>.vercel.app/mcp` as a Claude connector
